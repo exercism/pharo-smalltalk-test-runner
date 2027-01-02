@@ -32,4 +32,6 @@ jobs:
           cache-to: type=gha,mode=max
 
       - name: Run Tests in Docker
+        env:
+          SHA_OR_BRANCH: ${{ github.event.pull_request.head.sha || github.sha }}
         run: bin/run-tests-in-docker.sh

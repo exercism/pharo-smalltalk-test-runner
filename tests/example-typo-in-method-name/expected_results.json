@@ -1,5 +1,9 @@
 {
-  "version" : "2",
+  "features" : {
+    "tests" : [
+      "results_per_test"
+    ]
+  },
   "status" : "error",
   "message" : "Invalid source code - Package Exercise@ExampleTypoInMethodName depends on the following classes:\r  ExampleTypoInMethodNameATYPO\rYou must resolve these dependencies before you will be able to load these definitions: \r  ExampleTypoInMethodNameATYPO>>#exerciseMethodA\r"
 }

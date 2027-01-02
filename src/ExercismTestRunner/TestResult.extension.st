@@ -11,7 +11,7 @@ TestResult >> exercismTestRunnerData [
 	|testResults testRunnerDict|
 	testResults := self exercismTestResults.
 	testRunnerDict := {  
-		'version' -> ExercismManager trackVersionString.
+		'features' -> ({ 'tests' -> #('results_per_test') } asOrderedDictionary).
 		'status' -> self overallStatus.
 		
 	} asOrderedDictionary.
