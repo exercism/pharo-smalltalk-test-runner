@@ -16,7 +16,7 @@
 set -e
 
 # Build the Docker image
-docker build --build-arg GROUP_NAMES=testRunner --rm --load -t exercism/pharo-smalltalk-test-runner .
+docker build --build-arg GROUP_NAMES=testRunner --build-arg SHA_OR_BRANCH="${SHA_OR_BRANCH:-main}" --rm --load -t exercism/pharo-smalltalk-test-runner .
 
 # Run the Docker image using the settings mimicking the production environment
 docker run \
